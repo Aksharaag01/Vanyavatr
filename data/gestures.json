@@ -1,0 +1,2174 @@
+{
+ "version": 1,
+ "notice": "All motions are unreviewed. 'demo.*' entries are invented placeholders. 'book.*' entries are a developer's approximation from the NIOS course book (see reference_quality). None is accurate ISL until validation_status says so.",
+ "signs": [
+  {
+   "sign_id": "demo.hello",
+   "gloss": "HELLO",
+   "meaning": "greeting",
+   "words": [
+    "hello",
+    "hi",
+    "namaste"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.hello",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.thank-you",
+   "gloss": "THANK-YOU",
+   "meaning": "thanks",
+   "words": [
+    "thanks",
+    "thank you"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.thank-you",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.i",
+   "gloss": "I",
+   "meaning": "first person",
+   "words": [
+    "i",
+    "me",
+    "my",
+    "mine"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.i",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.you",
+   "gloss": "YOU",
+   "meaning": "second person",
+   "words": [
+    "you",
+    "your",
+    "yours"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.you",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.name",
+   "gloss": "NAME",
+   "meaning": "name",
+   "words": [
+    "name"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.name",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.what",
+   "gloss": "WHAT",
+   "meaning": "wh-question: what",
+   "words": [
+    "what"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.what",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.where",
+   "gloss": "WHERE",
+   "meaning": "wh-question: where",
+   "words": [
+    "where"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.where",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.help",
+   "gloss": "HELP",
+   "meaning": "help",
+   "words": [
+    "help"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.help",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.yes",
+   "gloss": "YES",
+   "meaning": "affirmation",
+   "words": [
+    "yes"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.yes",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.no",
+   "gloss": "NO",
+   "meaning": "negation",
+   "words": [
+    "no",
+    "not",
+    "never"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.no",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.good",
+   "gloss": "GOOD",
+   "meaning": "good",
+   "words": [
+    "good"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.good",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.learn",
+   "gloss": "LEARN",
+   "meaning": "learn",
+   "words": [
+    "learn",
+    "learning",
+    "study"
+   ],
+   "hand_configuration": "not specified - awaiting expert",
+   "movement": "demo keyframes",
+   "orientation": "not specified - awaiting expert",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.learn",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "book.india",
+   "gloss": "INDIA",
+   "meaning": "india",
+   "words": [
+    "india"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "text describes handshape, place and movement",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.india",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 86",
+   "reference_quality": "text describes handshape, place and movement"
+  },
+  {
+   "sign_id": "book.woman",
+   "gloss": "WOMAN",
+   "meaning": "woman",
+   "words": [
+    "woman",
+    "female"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "text gives handshape and place; movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.woman",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 4",
+   "reference_quality": "text gives handshape and place; movement assumed"
+  },
+  {
+   "sign_id": "book.male",
+   "gloss": "MALE",
+   "meaning": "male",
+   "words": [
+    "male",
+    "man"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.male",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 95",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.born",
+   "gloss": "BORN",
+   "meaning": "born",
+   "words": [
+    "born"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.born",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 95",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.marry",
+   "gloss": "MARRY",
+   "meaning": "marry",
+   "words": [
+    "marry",
+    "married"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.marry",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 4",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.son",
+   "gloss": "SON",
+   "meaning": "son",
+   "words": [
+    "son"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "compound stated in text; parts from static drawings, movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.son",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 95",
+   "reference_quality": "compound stated in text; parts from static drawings, movement assumed"
+  },
+  {
+   "sign_id": "book.daughter",
+   "gloss": "DAUGHTER",
+   "meaning": "daughter",
+   "words": [
+    "daughter"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "compound stated in text; parts from static drawings, movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.daughter",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 95",
+   "reference_quality": "compound stated in text; parts from static drawings, movement assumed"
+  },
+  {
+   "sign_id": "book.wife",
+   "gloss": "WIFE",
+   "meaning": "wife",
+   "words": [
+    "wife"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "compound stated in text; parts from static drawings, movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.wife",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 4",
+   "reference_quality": "compound stated in text; parts from static drawings, movement assumed"
+  },
+  {
+   "sign_id": "book.husband",
+   "gloss": "HUSBAND",
+   "meaning": "husband",
+   "words": [
+    "husband"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "compound stated in text; parts from static drawings, movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.husband",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 95",
+   "reference_quality": "compound stated in text; parts from static drawings, movement assumed"
+  },
+  {
+   "sign_id": "book.easy",
+   "gloss": "EASY",
+   "meaning": "easy",
+   "words": [
+    "easy"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.easy",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 2",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.spicy",
+   "gloss": "SPICY",
+   "meaning": "spicy",
+   "words": [
+    "spicy"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.spicy",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 88",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.remember",
+   "gloss": "REMEMBER",
+   "meaning": "remember",
+   "words": [
+    "remember"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.remember",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 113",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.worry",
+   "gloss": "WORRY",
+   "meaning": "worry",
+   "words": [
+    "worry",
+    "worried"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.worry",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 114",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "book.laptop",
+   "gloss": "LAPTOP",
+   "meaning": "laptop",
+   "words": [
+    "laptop"
+   ],
+   "hand_configuration": "approximate",
+   "movement": "static drawing only: movement assumed",
+   "orientation": "approximate",
+   "facial_markers": [],
+   "context": "from course book",
+   "animation": "book.laptop",
+   "validation_status": "unvalidated-demo",
+   "source": "NIOS Indian Sign Language (230), Book 1, printed page 112",
+   "reference_quality": "static drawing only: movement assumed"
+  },
+  {
+   "sign_id": "demo.love",
+   "gloss": "LOVE",
+   "meaning": "love",
+   "words": [
+    "love",
+    "loves",
+    "loved",
+    "loving"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.love",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.bye",
+   "gloss": "BYE",
+   "meaning": "bye",
+   "words": [
+    "bye",
+    "goodbye"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.bye",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.see",
+   "gloss": "SEE",
+   "meaning": "see",
+   "words": [
+    "see",
+    "sees",
+    "saw",
+    "seeing",
+    "seen"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.see",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.we",
+   "gloss": "WE",
+   "meaning": "we",
+   "words": [
+    "we",
+    "us",
+    "our",
+    "ours"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.we",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.he",
+   "gloss": "HE",
+   "meaning": "he",
+   "words": [
+    "he",
+    "him",
+    "his"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.he",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.she",
+   "gloss": "SHE",
+   "meaning": "she",
+   "words": [
+    "she",
+    "her",
+    "hers"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.she",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.they",
+   "gloss": "THEY",
+   "meaning": "they",
+   "words": [
+    "they",
+    "them",
+    "their"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.they",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.this",
+   "gloss": "THIS",
+   "meaning": "this",
+   "words": [
+    "this",
+    "these"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.this",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.that",
+   "gloss": "THAT",
+   "meaning": "that",
+   "words": [
+    "that",
+    "those"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.that",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.here",
+   "gloss": "HERE",
+   "meaning": "here",
+   "words": [
+    "here"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.here",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.there",
+   "gloss": "THERE",
+   "meaning": "there",
+   "words": [
+    "there"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.there",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.it",
+   "gloss": "IT",
+   "meaning": "it",
+   "words": [
+    "it",
+    "its"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.it",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.go",
+   "gloss": "GO",
+   "meaning": "go",
+   "words": [
+    "go",
+    "goes",
+    "going",
+    "went",
+    "gone"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.go",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.come",
+   "gloss": "COME",
+   "meaning": "come",
+   "words": [
+    "come",
+    "comes",
+    "coming",
+    "came"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.come",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.eat",
+   "gloss": "EAT",
+   "meaning": "eat",
+   "words": [
+    "eat",
+    "eats",
+    "eating",
+    "ate"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.eat",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.drink",
+   "gloss": "DRINK",
+   "meaning": "drink",
+   "words": [
+    "drink",
+    "drinks",
+    "drinking",
+    "drank"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.drink",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.food",
+   "gloss": "FOOD",
+   "meaning": "food",
+   "words": [
+    "food"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.food",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.water",
+   "gloss": "WATER",
+   "meaning": "water",
+   "words": [
+    "water"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.water",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.home",
+   "gloss": "HOME",
+   "meaning": "home",
+   "words": [
+    "home",
+    "house"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.home",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.school",
+   "gloss": "SCHOOL",
+   "meaning": "school",
+   "words": [
+    "school"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.school",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.work",
+   "gloss": "WORK",
+   "meaning": "work",
+   "words": [
+    "work",
+    "works",
+    "working",
+    "worked"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.work",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.friend",
+   "gloss": "FRIEND",
+   "meaning": "friend",
+   "words": [
+    "friend",
+    "friends"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.friend",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.family",
+   "gloss": "FAMILY",
+   "meaning": "family",
+   "words": [
+    "family"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.family",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.mother",
+   "gloss": "MOTHER",
+   "meaning": "mother",
+   "words": [
+    "mother",
+    "mom",
+    "mum",
+    "mummy"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.mother",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.father",
+   "gloss": "FATHER",
+   "meaning": "father",
+   "words": [
+    "father",
+    "dad",
+    "papa"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.father",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.brother",
+   "gloss": "BROTHER",
+   "meaning": "brother",
+   "words": [
+    "brother",
+    "brothers"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.brother",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.sister",
+   "gloss": "SISTER",
+   "meaning": "sister",
+   "words": [
+    "sister",
+    "sisters"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.sister",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.child",
+   "gloss": "CHILD",
+   "meaning": "child",
+   "words": [
+    "child",
+    "children",
+    "kid",
+    "kids"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.child",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.happy",
+   "gloss": "HAPPY",
+   "meaning": "happy",
+   "words": [
+    "happy",
+    "happiness"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.happy",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.sad",
+   "gloss": "SAD",
+   "meaning": "sad",
+   "words": [
+    "sad"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.sad",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.like",
+   "gloss": "LIKE",
+   "meaning": "like",
+   "words": [
+    "like",
+    "likes",
+    "liked"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.like",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.want",
+   "gloss": "WANT",
+   "meaning": "want",
+   "words": [
+    "want",
+    "wants",
+    "wanted"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.want",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.need",
+   "gloss": "NEED",
+   "meaning": "need",
+   "words": [
+    "need",
+    "needs",
+    "needed"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.need",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.know",
+   "gloss": "KNOW",
+   "meaning": "know",
+   "words": [
+    "know",
+    "knows",
+    "knew"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.know",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.think",
+   "gloss": "THINK",
+   "meaning": "think",
+   "words": [
+    "think",
+    "thinks",
+    "thinking",
+    "thought"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.think",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.forget",
+   "gloss": "FORGET",
+   "meaning": "forget",
+   "words": [
+    "forget",
+    "forgets",
+    "forgot"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.forget",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.understand",
+   "gloss": "UNDERSTAND",
+   "meaning": "understand",
+   "words": [
+    "understand",
+    "understands",
+    "understood"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.understand",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.today",
+   "gloss": "TODAY",
+   "meaning": "today",
+   "words": [
+    "today"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.today",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.tomorrow",
+   "gloss": "TOMORROW",
+   "meaning": "tomorrow",
+   "words": [
+    "tomorrow"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.tomorrow",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.yesterday",
+   "gloss": "YESTERDAY",
+   "meaning": "yesterday",
+   "words": [
+    "yesterday"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.yesterday",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.now",
+   "gloss": "NOW",
+   "meaning": "now",
+   "words": [
+    "now"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.now",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.morning",
+   "gloss": "MORNING",
+   "meaning": "morning",
+   "words": [
+    "morning"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.morning",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.night",
+   "gloss": "NIGHT",
+   "meaning": "night",
+   "words": [
+    "night"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.night",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.day",
+   "gloss": "DAY",
+   "meaning": "day",
+   "words": [
+    "day",
+    "days"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.day",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.time",
+   "gloss": "TIME",
+   "meaning": "time",
+   "words": [
+    "time"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.time",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.how",
+   "gloss": "HOW",
+   "meaning": "how",
+   "words": [
+    "how"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.how",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.who",
+   "gloss": "WHO",
+   "meaning": "who",
+   "words": [
+    "who"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.who",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.when",
+   "gloss": "WHEN",
+   "meaning": "when",
+   "words": [
+    "when"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.when",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.why",
+   "gloss": "WHY",
+   "meaning": "why",
+   "words": [
+    "why"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.why",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.sorry",
+   "gloss": "SORRY",
+   "meaning": "sorry",
+   "words": [
+    "sorry"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.sorry",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.welcome",
+   "gloss": "WELCOME",
+   "meaning": "welcome",
+   "words": [
+    "welcome"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.welcome",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.bad",
+   "gloss": "BAD",
+   "meaning": "bad",
+   "words": [
+    "bad"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.bad",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.big",
+   "gloss": "BIG",
+   "meaning": "big",
+   "words": [
+    "big"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.big",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.small",
+   "gloss": "SMALL",
+   "meaning": "small",
+   "words": [
+    "small"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.small",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.new",
+   "gloss": "NEW",
+   "meaning": "new",
+   "words": [
+    "new"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.new",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.old",
+   "gloss": "OLD",
+   "meaning": "old",
+   "words": [
+    "old"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.old",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.very",
+   "gloss": "VERY",
+   "meaning": "very",
+   "words": [
+    "very"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.very",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.all",
+   "gloss": "ALL",
+   "meaning": "all",
+   "words": [
+    "all",
+    "everyone",
+    "everything"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.all",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.more",
+   "gloss": "MORE",
+   "meaning": "more",
+   "words": [
+    "more"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.more",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.many",
+   "gloss": "MANY",
+   "meaning": "many",
+   "words": [
+    "many",
+    "much",
+    "lot"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.many",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.can",
+   "gloss": "CAN",
+   "meaning": "can",
+   "words": [
+    "can"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.can",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.will",
+   "gloss": "WILL",
+   "meaning": "will",
+   "words": [
+    "will",
+    "shall"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.will",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.must",
+   "gloss": "MUST",
+   "meaning": "must",
+   "words": [
+    "must"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.must",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.have",
+   "gloss": "HAVE",
+   "meaning": "have",
+   "words": [
+    "have",
+    "has",
+    "had"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.have",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.give",
+   "gloss": "GIVE",
+   "meaning": "give",
+   "words": [
+    "give",
+    "gives",
+    "gave"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.give",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.take",
+   "gloss": "TAKE",
+   "meaning": "take",
+   "words": [
+    "take",
+    "takes",
+    "took"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.take",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.look",
+   "gloss": "LOOK",
+   "meaning": "look",
+   "words": [
+    "look",
+    "looks",
+    "looking"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.look",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.hear",
+   "gloss": "HEAR",
+   "meaning": "hear",
+   "words": [
+    "hear",
+    "hears",
+    "heard"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.hear",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.say",
+   "gloss": "SAY",
+   "meaning": "say",
+   "words": [
+    "say",
+    "says",
+    "said"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.say",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.tell",
+   "gloss": "TELL",
+   "meaning": "tell",
+   "words": [
+    "tell",
+    "tells",
+    "told"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.tell",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.sleep",
+   "gloss": "SLEEP",
+   "meaning": "sleep",
+   "words": [
+    "sleep",
+    "sleeps",
+    "sleeping"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.sleep",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.play",
+   "gloss": "PLAY",
+   "meaning": "play",
+   "words": [
+    "play",
+    "plays",
+    "playing"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.play",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.read",
+   "gloss": "READ",
+   "meaning": "read",
+   "words": [
+    "read",
+    "reads",
+    "reading"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.read",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.write",
+   "gloss": "WRITE",
+   "meaning": "write",
+   "words": [
+    "write",
+    "writes",
+    "writing"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.write",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.make",
+   "gloss": "MAKE",
+   "meaning": "make",
+   "words": [
+    "make",
+    "makes",
+    "made"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.make",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.get",
+   "gloss": "GET",
+   "meaning": "get",
+   "words": [
+    "get",
+    "gets",
+    "got"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.get",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.buy",
+   "gloss": "BUY",
+   "meaning": "buy",
+   "words": [
+    "buy",
+    "bought"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.buy",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.call",
+   "gloss": "CALL",
+   "meaning": "call",
+   "words": [
+    "call",
+    "calls",
+    "called"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.call",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.wait",
+   "gloss": "WAIT",
+   "meaning": "wait",
+   "words": [
+    "wait",
+    "waiting"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.wait",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.start",
+   "gloss": "START",
+   "meaning": "start",
+   "words": [
+    "start",
+    "starts",
+    "started"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.start",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.finish",
+   "gloss": "FINISH",
+   "meaning": "finish",
+   "words": [
+    "finish",
+    "finished"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.finish",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.birthday",
+   "gloss": "BIRTHDAY",
+   "meaning": "birthday",
+   "words": [
+    "birthday"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.birthday",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.celebrate",
+   "gloss": "CELEBRATE",
+   "meaning": "celebrate",
+   "words": [
+    "celebrate",
+    "celebration",
+    "celebrating"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.celebrate",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.cake",
+   "gloss": "CAKE",
+   "meaning": "cake",
+   "words": [
+    "cake"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.cake",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.party",
+   "gloss": "PARTY",
+   "meaning": "party",
+   "words": [
+    "party"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.party",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.video",
+   "gloss": "VIDEO",
+   "meaning": "video",
+   "words": [
+    "video",
+    "videos",
+    "vlog"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.video",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.watch",
+   "gloss": "WATCH",
+   "meaning": "watch",
+   "words": [
+    "watch",
+    "watching"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.watch",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.money",
+   "gloss": "MONEY",
+   "meaning": "money",
+   "words": [
+    "money"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.money",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.book",
+   "gloss": "BOOK",
+   "meaning": "book",
+   "words": [
+    "book",
+    "books"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.book",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.phone",
+   "gloss": "PHONE",
+   "meaning": "phone",
+   "words": [
+    "phone"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.phone",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.car",
+   "gloss": "CAR",
+   "meaning": "car",
+   "words": [
+    "car"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.car",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.city",
+   "gloss": "CITY",
+   "meaning": "city",
+   "words": [
+    "city"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.city",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.country",
+   "gloss": "COUNTRY",
+   "meaning": "country",
+   "words": [
+    "country"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.country",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.people",
+   "gloss": "PEOPLE",
+   "meaning": "people",
+   "words": [
+    "people"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.people",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.person",
+   "gloss": "PERSON",
+   "meaning": "person",
+   "words": [
+    "person"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.person",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.beautiful",
+   "gloss": "BEAUTIFUL",
+   "meaning": "beautiful",
+   "words": [
+    "beautiful",
+    "nice"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.beautiful",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.great",
+   "gloss": "GREAT",
+   "meaning": "great",
+   "words": [
+    "great",
+    "awesome"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.great",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.okay",
+   "gloss": "OKAY",
+   "meaning": "okay",
+   "words": [
+    "okay",
+    "ok"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.okay",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.fine",
+   "gloss": "FINE",
+   "meaning": "fine",
+   "words": [
+    "fine"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.fine",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.again",
+   "gloss": "AGAIN",
+   "meaning": "again",
+   "words": [
+    "again"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.again",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.also",
+   "gloss": "ALSO",
+   "meaning": "also",
+   "words": [
+    "also",
+    "too"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.also",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.really",
+   "gloss": "REALLY",
+   "meaning": "really",
+   "words": [
+    "really"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.really",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.little",
+   "gloss": "LITTLE",
+   "meaning": "little",
+   "words": [
+    "little"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.little",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.first",
+   "gloss": "FIRST",
+   "meaning": "first",
+   "words": [
+    "first"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.first",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.last",
+   "gloss": "LAST",
+   "meaning": "last",
+   "words": [
+    "last"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.last",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.year",
+   "gloss": "YEAR",
+   "meaning": "year",
+   "words": [
+    "year",
+    "years"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.year",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.week",
+   "gloss": "WEEK",
+   "meaning": "week",
+   "words": [
+    "week"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.week",
+   "validation_status": "unvalidated-demo"
+  },
+  {
+   "sign_id": "demo.month",
+   "gloss": "MONTH",
+   "meaning": "month",
+   "words": [
+    "month"
+   ],
+   "hand_configuration": "invented",
+   "movement": "invented demo motion",
+   "orientation": "invented",
+   "facial_markers": [],
+   "context": "demo vocabulary",
+   "animation": "demo.month",
+   "validation_status": "unvalidated-demo"
+  }
+ ]
+}
